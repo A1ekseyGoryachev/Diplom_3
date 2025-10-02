@@ -32,7 +32,7 @@ class TestBasicFunctionality:
             order_feed_page = OrderFeedPage(driver)
             order_feed_page.wait_for_total_all_time_title()
         with allure.step('Проверяем, что текущий Url совпадает с Url страницы "Лента заказов"'):
-            assert order_feed_page.get_current_url() == Url.ORDER_FEED_PAGE, f'Текущий Url не совпадает с Url страницы ленты заказов'
+            assert order_feed_page.get_current_url() == Url.BASE_URL+Url.ORDER_FEED_PAGE, f'Текущий Url не совпадает с Url страницы ленты заказов'
 
 
     @allure.title('Проверяем, что при нажатии на ингредиент появляется всплывающее окно с деталями ингредиента')
